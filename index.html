@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>모두모아(MODUMOA) - 프리미엄 벤더 솔루션</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Noto Sans KR & Playfair Display Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        /* 커스텀 테마 설정 */
+        :root {
+            --color-navy: #0f172a;
+            --color-gold: #fbbf24;
+            --color-light-navy: #1e293b;
+        }
+
+        /* 폰트 적용 */
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #e2e8f0; /* 배경색 */
+        }
+
+        /* 커스텀 Tailwind 설정 */
+        .gold-text { color: var(--color-gold); }
+        .bg-navy { background-color: var(--color-navy); }
+        .bg-light-navy { background-color: var(--color-light-navy); }
+        .border-gold { border-color: var(--color-gold); }
+        .shadow-gold-light { box-shadow: 0 0 15px rgba(251, 191, 36, 0.4); }
+
+        /* 타이틀 스타일 */
+        .section-title {
+            font-size: 2.5rem; /* 40px */
+            font-weight: 700;
+            margin-bottom: 2.5rem;
+            color: white;
+            padding-left: 1.5rem;
+            border-left: 5px solid var(--color-gold);
+            line-height: 1.2;
+        }
+
+        /* 로고 폰트 스타일 (Playfair Display) */
+        .logo-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* 이미지 오버레이 (마지막 섹션) */
+        .overlay-image {
+            background-image: url('http://googleusercontent.com/image_collection/image_retrieval/16035142954901762579');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-navy text-gray-200 antialiased">
+
+    <!-- 1. Header & Navigation (간단한 네비게이션) -->
+    <header class="bg-light-navy sticky top-0 z-50 shadow-lg">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <a href="#home" class="flex items-center space-x-2">
+                <div class="w-8 h-8 rounded-full border-2 border-gold flex items-center justify-center">
+                    <i class="fas fa-link gold-text text-xl"></i>
+                </div>
+                <span class="text-2xl font-bold logo-font gold-text">MODUMOA</span>
+            </a>
+            <div class="space-x-4 text-sm font-medium hidden md:flex">
+                <a href="#experience" class="hover:gold-text transition duration-300">경험</a>
+                <a href="#value" class="hover:gold-text transition duration-300">핵심가치</a>
+                <a href="#winwin" class="hover:gold-text transition duration-300">성장전략</a>
+                <a href="#process" class="hover:gold-text transition duration-300">프로세스</a>
+                <a href="#contact" class="px-3 py-1 bg-gold text-navy rounded-full font-semibold hover:bg-yellow-400 transition duration-300">문의하기</a>
+            </div>
+            <!-- Mobile Menu Button (생략, 단순 링크 제공) -->
+        </nav>
+    </header>
+
+    <!-- 2. Hero Section (Slide 1) -->
+    <section id="home" class="relative pt-24 pb-32 md:pt-40 md:pb-52 bg-navy overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <!-- 로고 이미지 -->
+            <div class="w-40 h-40 mx-auto mb-8 border-4 border-gold rounded-full overflow-hidden shadow-gold-light">
+                <img src="http://googleusercontent.com/image_generation_content/0" alt="MODUMOA 로고" class="w-full h-full object-cover">
+            </div>
+            
+            <h1 class="text-7xl md:text-8xl font-extrabold logo-font gold-text mb-4">
+                MODUMOA
+            </h1>
+            <p class="text-2xl md:text-3xl font-light text-gray-400 mb-8 tracking-widest">
+                PREMIUM VENDOR SOLUTION
+            </p>
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-10">
+                신뢰를 연결하고,<br class="md:hidden"> 가치를 더하다
+            </h2>
+            <a href="#contact" class="inline-block px-10 py-4 bg-gold text-navy text-lg font-bold rounded-full hover:bg-yellow-400 transition duration-300 shadow-xl transform hover:scale-105">
+                파트너십 문의
+            </a>
+        </div>
+        <!-- 배경 효과 -->
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" viewBox="0 0 1440 810" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="720" cy="405" r="400" stroke="#fbbf24" stroke-opacity="0.1" stroke-width="200"></circle>
+            </svg>
+        </div>
+    </section>
+
+    <!-- 3. About/Experience Section (Slide 2) -->
+    <section id="experience" class="py-20 md:py-32 bg-light-navy">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title text-gray-50 mb-16">경험은 곧 신뢰입니다</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8 md:gap-12">
+                <!-- 전문적 역량 (Professional Mastery) -->
+                <div class="p-8 md:p-10 bg-navy rounded-xl border border-gold/30 shadow-lg transform transition duration-300 hover:scale-[1.01]">
+                    <h3 class="text-3xl font-bold gold-text mb-4 flex items-center">
+                        <i class="fa-solid fa-briefcase mr-3 text-gold"></i> Professional Mastery
+                    </h3>
+                    <ul class="space-y-4 text-lg text-gray-300">
+                        <li class="pl-6 relative before:content-[''] before:absolute before:left-0 before:top-2 before:w-2 before:h-2 before:rounded-full before:bg-gold">
+                            <strong>10년 가전 유통 경력:</strong> 대형 유통사 최전선에서 쌓은 판매 전략과 노하우.
+                        </li>
+                        <li class="pl-6 relative before:content-[''] before:absolute before:left-0 before:top-2 before:w-2 before:h-2 before:rounded-full before:bg-gold">
+                            <strong>시장 분석 능력:</strong> 트렌드를 읽고 '팔리는 상품'을 선별하는 데이터 기반의 안목.
+                        </li>
+                        <li class="pl-6 relative before:content-[''] before:absolute before:left-0 before:top-2 before:w-2 before:h-2 before:rounded-full before:bg-gold">
+                            <strong>B2B/B2C 이해:</strong> 공급사와 소비자 모두를 만족시키는 중재 및 협상 능력 보유.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 라이프스타일 통찰 (Personal Insight) -->
+                <div class="p-8 md:p-10 bg-navy rounded-xl border border-gold/30 shadow-lg transform transition duration-300 hover:scale-[1.01]">
+                    <h3 class="text-3xl font-bold gold-text mb-4 flex items-center">
+                        <i class="fa-solid fa-heart mr-3 text-gold"></i> Personal Insight
+                    </h3>
+                    <ul class="space-y-4 text-lg text-gray-300">
+                        <li class="pl-6 relative before:content-[''] before:absolute before:left-0 before:top-2 before:w-2 before:h-2 before:rounded-full before:bg-gold">
+                            <strong>뷰티 & 라이프스타일 전문가:</strong> 피부관리사 자격 기반, 성분/효능을 꿰뚫는 전문성.
+                        </li>
+                        <li class="pl-6 relative before:content-[''] before:absolute before:left-0 before:top-2 before:w-2 before:h-2 before:rounded-full before:bg-gold">
+                            <strong>40대 주부의 공감력:</strong> 타겟 고객(육아맘, 주부)의 니즈를 정확히 파악하는 실생활 경험.
+                        </li>
+                        <li class="pl-6 relative before:content-[''] before:absolute before:left-0 before:top-2 before:w-2 before:h-2 before:rounded-full before:bg-gold">
+                            <strong>서비스 마인드:</strong> 펜션 운영 경험을 통한 섬세한 CS 관리 노하우.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Core Values Section (Slide 4) -->
+    <section id="value" class="py-20 md:py-32 bg-navy">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title text-gray-50 mb-16">MODUMOA 벤더 솔루션 3대 약속</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Promise 1 -->
+                <div class="p-8 bg-light-navy rounded-xl border border-gold/30 text-center transition duration-300 hover:shadow-2xl hover:border-gold">
+                    <i class="fa-solid fa-check-double text-5xl gold-text mb-4"></i>
+                    <h3 class="text-2xl font-bold text-white mb-3">실패 없는 큐레이션</h3>
+                    <p class="text-gray-400">판매 전문가의 인사이트가 담긴<br><strong>'팔리는 상품'</strong>만 제안합니다.</p>
+                </div>
+                <!-- Promise 2 -->
+                <div class="p-8 bg-light-navy rounded-xl border border-gold/30 text-center transition duration-300 hover:shadow-2xl hover:border-gold">
+                    <i class="fa-solid fa-shield-virus text-5xl gold-text mb-4"></i>
+                    <h3 class="text-2xl font-bold text-white mb-3">리스크 제로 시스템</h3>
+                    <p class="text-gray-400">배송, CS, 품절 등 모든 이슈를<br><strong>사전에 예측하고 방어</strong>합니다.</p>
+                </div>
+                <!-- Promise 3 -->
+                <div class="p-8 bg-light-navy rounded-xl border border-gold/30 text-center transition duration-300 hover:shadow-2xl hover:border-gold">
+                    <i class="fa-solid fa-scale-balanced text-5xl gold-text mb-4"></i>
+                    <h3 class="text-2xl font-bold text-white mb-3">투명한 상생 정산</h3>
+                    <p class="text-gray-400">복잡한 유통 단계를 줄여<br>파트너에게 <strong>최적의 마진</strong>을 보장합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Win-Win Strategy (Slide 5) -->
+    <section id="winwin" class="py-20 md:py-32 bg-light-navy">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title text-gray-50 mb-16">모두가 성공하는 Win-Win 전략</h2>
+            
+            <div class="bg-navy rounded-xl overflow-hidden border border-gold/50 shadow-2xl">
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="bg-gold/10 text-gold text-xl font-bold uppercase tracking-wider">
+                            <th class="p-5 w-1/2">공급사 (Brand)</th>
+                            <th class="p-5 w-1/2">판매자 (Influencer)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-gray-700 hover:bg-navy/50 transition">
+                            <td class="p-5 flex items-center"><i class="fa-solid fa-circle-check gold-text mr-3"></i> 신규 유통 채널 확보로 매출 증대</td>
+                            <td class="p-5 flex items-center"><i class="fa-solid fa-circle-check gold-text mr-3"></i> 검증된 고품질 상품 소싱</td>
+                        </tr>
+                        <tr class="border-b border-gray-700 hover:bg-navy/50 transition">
+                            <td class="p-5 flex items-center"><i class="fa-solid fa-circle-check gold-text mr-3"></i> 대량 판매를 통한 재고 부담 해소</td>
+                            <td class="p-5 flex items-center"><i class="fa-solid fa-circle-check gold-text mr-3"></i> 경쟁력 있는 공급가 & 높은 마진</td>
+                        </tr>
+                        <tr class="hover:bg-navy/50 transition">
+                            <td class="p-5 flex items-center"><i class="fa-solid fa-circle-check gold-text mr-3"></i> 브랜드 인지도 상승 및 마케팅 효과</td>
+                            <td class="p-5 flex items-center"><i class="fa-solid fa-circle-check gold-text mr-3"></i> CS/배송/재고 관리 업무 해방</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="text-center text-xl gold-text font-medium mt-10">
+                "MODUMOA는 공급자와 판매자 사이의 튼튼한 다리가 되어드립니다."
+            </p>
+        </div>
+    </section>
+
+    <!-- 6. Process Section (Slide 6) -->
+    <section id="process" class="py-20 md:py-32 bg-navy">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title text-gray-50 mb-20">성공을 위한 5단계 프로세스</h2>
+
+            <!-- Timeline Structure -->
+            <div class="relative flex justify-between items-center w-full">
+                <!-- Line -->
+                <div class="absolute inset-x-0 top-1/2 h-0.5 bg-gray-700 z-0"></div>
+
+                <!-- Process Steps (5 Steps) -->
+                <div class="flex justify-between w-full relative z-10">
+                    <!-- Step 1 -->
+                    <div class="w-1/5 text-center">
+                        <div class="w-6 h-6 mx-auto bg-navy border-4 border-gold rounded-full transform -translate-y-1/2"></div>
+                        <div class="mt-4 p-4 rounded-lg bg-light-navy border border-gold/50 shadow-md">
+                            <h3 class="text-xl font-bold gold-text mb-2">01. 컨설팅</h3>
+                            <p class="text-sm text-gray-400">채널 분석 및 전략 수립</p>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="w-1/5 text-center">
+                        <div class="w-6 h-6 mx-auto bg-navy border-4 border-gold rounded-full transform -translate-y-1/2"></div>
+                        <div class="mt-4 p-4 rounded-lg bg-light-navy border border-gold/50 shadow-md">
+                            <h3 class="text-xl font-bold gold-text mb-2">02. 소싱</h3>
+                            <p class="text-sm text-gray-400">최적 상품 매칭 & 샘플링</p>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="w-1/5 text-center">
+                        <div class="w-6 h-6 mx-auto bg-navy border-4 border-gold rounded-full transform -translate-y-1/2"></div>
+                        <div class="mt-4 p-4 rounded-lg bg-light-navy border border-gold/50 shadow-md">
+                            <h3 class="text-xl font-bold gold-text mb-2">03. 오픈</h3>
+                            <p class="text-sm text-gray-400">상세페이지 지원 & 판매 개시</p>
+                        </div>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="w-1/5 text-center">
+                        <div class="w-6 h-6 mx-auto bg-navy border-4 border-gold rounded-full transform -translate-y-1/2"></div>
+                        <div class="mt-4 p-4 rounded-lg bg-light-navy border border-gold/50 shadow-md">
+                            <h3 class="text-xl font-bold gold-text mb-2">04. 관리</h3>
+                            <p class="text-sm text-gray-400">전문 CS 응대 & 실시간 배송</p>
+                        </div>
+                    </div>
+                    <!-- Step 5 -->
+                    <div class="w-1/5 text-center">
+                        <div class="w-6 h-6 mx-auto bg-navy border-4 border-gold rounded-full transform -translate-y-1/2"></div>
+                        <div class="mt-4 p-4 rounded-lg bg-light-navy border border-gold/50 shadow-md">
+                            <h3 class="text-xl font-bold gold-text mb-2">05. 정산</h3>
+                            <p class="text-sm text-gray-400">투명한 공유 & 신속 정산</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Contact Section (Slide 7) -->
+    <section id="contact" class="bg-navy">
+        <div class="grid md:grid-cols-2 min-h-[500px] border-t border-gold/20">
+            <!-- Contact Info -->
+            <div class="p-10 md:p-20 flex flex-col justify-center">
+                <h2 class="text-4xl md:text-5xl font-extrabold gold-text mb-6 leading-tight">
+                    함께 성장할<br>준비가 되셨나요?
+                </h2>
+                <p class="text-xl text-gray-300 mb-10">
+                    MODUMOA는 귀하의 성공을 위한<br>가장 신뢰할 수 있는 벤더 파트너입니다.<br>지금 바로 문의주세요.
+                </p>
+                <div class="space-y-4 text-lg">
+                    <p class="flex items-center"><i class="fa-solid fa-phone gold-text w-6 mr-3"></i> 010-1234-5678</p>
+                    <p class="flex items-center"><i class="fa-solid fa-envelope gold-text w-6 mr-3"></i> contact@modumoa.com</p>
+                    <p class="flex items-center"><i class="fa-solid fa-location-dot gold-text w-6 mr-3"></i> 서울특별시 강남구 테헤란로 123</p>
+                </div>
+            </div>
+            <!-- Abstract Image / CTA Area -->
+            <div class="overlay-image hidden md:block relative">
+                <div class="absolute inset-0 bg-navy opacity-70"></div>
+                <div class="absolute inset-0 flex flex-col justify-center items-center p-10 text-center">
+                    <i class="fa-solid fa-handshake text-6xl gold-text mb-6"></i>
+                    <p class="text-2xl font-semibold text-white mb-4">MODUMOA와 함께라면</p>
+                    <p class="text-4xl font-extrabold gold-text logo-font">가능합니다</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="bg-light-navy py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-400">
+            <p class="mb-2">&copy; 2025 MODUMOA. All rights reserved.</p>
+            <p class="text-sm">Connecting Trust, Amplifying Value</p>
+        </div>
+    </footer>
+
+</body>
+</html>
